@@ -1,0 +1,15 @@
+# Local secrets
+.env
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+
+# Generated database and Python cache
+my_database.db
+__pycache__/
+*.py[cod]
+
+# Specific
+Build.pdf

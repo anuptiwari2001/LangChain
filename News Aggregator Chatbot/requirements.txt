@@ -1,0 +1,8 @@
+streamlit>=1.28.0
+langchain>=0.2.0
+langchain-groq>=0.1.0
+langchain-community>=0.2.0
+google-search-results>=2.4.2
+tiktoken
+emoji
+python-dotenv

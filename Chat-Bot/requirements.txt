@@ -1,0 +1,7 @@
+streamlit
+groq
+pypdf
+beautifulsoup4
+requests
+rank-bm25
+python-dotenv
