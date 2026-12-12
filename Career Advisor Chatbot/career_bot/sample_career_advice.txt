@@ -1,0 +1,29 @@
+How to Choose a Career Path
+
+1. Self-assessment is the foundation. List your top 5 interests, top 5 skills, and top 5 values.
+2. Research roles that intersect all three. Talk to people already doing the job (informational interviews).
+3. Test the waters with projects, internships, or freelance gigs before fully committing.
+4. Consider location, compensation range, and long-term growth.
+5. Revisit your decision every 2–3 years; careers evolve.
+
+AI Career Roadmap (2025–2027)
+
+Beginner:
+- Python, SQL, Git
+- Math: linear algebra, probability, calculus basics
+- Classical ML (scikit-learn) + basic deep learning (PyTorch or TensorFlow)
+
+Intermediate:
+- Transformers, LLMs, fine-tuning, RAG
+- MLOps: Docker, cloud (AWS/GCP), experiment tracking
+- Build 3–5 polished portfolio projects with real impact metrics
+
+Advanced:
+- Research papers + reproduction
+- Scaling training, quantization, inference optimization
+- Domain specialization (healthcare, robotics, finance, etc.)
+
+Soft skills that differentiate top AI professionals:
+- Clear technical writing
+- Ability to explain complex ideas to non-technical stakeholders
+- Collaboration across product, design, and engineering
